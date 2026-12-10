@@ -1,0 +1,42 @@
+# PLK Popup Blocker 🚫🪟
+
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows)
+![Release](https://img.shields.io/github/v/release/PhiloLuk/PLK-Popup-Blocker?style=for-the-badge&color=2ea44f)
+![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)
+
+**PLK Popup Blocker** is an ultra-lightweight Windows background utility designed to keep your workspace free from interruptions. Once you identify an unwanted popup, reminder dialog, or nag screen for the first time, the tool automatically detects and hides it instantaneously whenever it reappears—including stubborn modal windows that lack a close (`X`) button.
+
+---
+
+### 📸 Interface Preview
+> *(احذف هذا السطر واسحب صورة واجهة الأداة وأفلتها هنا مباشرة في محرر GitHub)*
+
+---
+
+### ✨ Key Features
+
+* 🎯 **One-Time Target Selection:** Pick or register any annoying popup window once, and PLK Popup Blocker will automatically suppress it every time it triggers afterward.
+* ⚡ **Instantaneous Hiding:** Detects matching window handles the millisecond they spawn and hides them immediately before they disrupt your workflow.
+* 🚫 **Bypasses Missing Close Buttons:** Works seamlessly on borderless dialogs, forced reminders, and modal windows that intentionally omit a standard close (`X`) button.
+* 🛡️ **Safe & Non-Intrusive:** Operates purely at the Windows UI/window-management level—it never patches, cracks, or modifies target application files.
+* 🪶 **Near-Zero Resource Footprint:** Runs quietly in the background with minimal CPU and RAM consumption.
+
+---
+
+### 📥 Download & Getting Started
+
+1. Go to the [**Releases**](https://github.com/PhiloLuk/PLK-Popup-Blocker/releases) page on the right side of this repository.
+2. Download the latest `PLK_Popup_Blocker.exe` (or `.zip` archive).
+3. Run the executable *(run as Administrator if you need to hide popups spawned by elevated programs)*.
+4. Select the target popup window once to add it to your hide list, and let the tool handle the rest automatically.
+
+---
+
+### 💻 System Requirements
+* **OS:** Windows 10 or Windows 11 (64-bit)
+
+---
+
+### 🔒 License & Copyright
+Copyright © 2026 **PhiloLuk**. All Rights Reserved.  
+This software is proprietary freeware for personal use. Decompiling, reverse-engineering, or redistributing modified binaries without explicit permission is strictly prohibited.
