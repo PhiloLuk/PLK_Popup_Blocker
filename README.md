@@ -9,7 +9,7 @@
 ---
 
 ### 📸 Interface Preview
-> *(احذف هذا السطر واسحب صورة واجهة الأداة وأفلتها هنا مباشرة في محرر GitHub)*
+<img width="1106" height="658" alt="Screenshot 2026-12-10 011720" src="https://github.com/user-attachments/assets/3249d8ae-bee9-41d8-916f-3bf6538d7668" />
 
 ---
 
