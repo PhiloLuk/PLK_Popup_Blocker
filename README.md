@@ -25,7 +25,7 @@
 
 ### 📥 Download & Getting Started
 
-1. Go to the [**Releases**]([https://github.com/PhiloLuk/PLK-Popup-Blocker/releases](https://github.com/PhiloLuk/PLK_Popup_Blocker/releases/download/v1.0/PLK_Popup_Blocker_Setup.exe)) page on the right side of this repository.
+1. Go to the [**Releases**](https://github.com/PhiloLuk/PLK_Popup_Blocker/releases/download/v1.0/PLK_Popup_Blocker_Setup.exe) page on the right side of this repository.
 2. Download the latest `PLK_Popup_Blocker.exe` (or `.zip` archive).
 3. Run the executable *(run as Administrator if you need to hide popups spawned by elevated programs)*.
 4. Select the target popup window once to add it to your hide list, and let the tool handle the rest automatically.
