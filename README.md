@@ -9,6 +9,9 @@
 ---
 
 ### 📸 Interface Preview
+
+<img width="1536" height="1024" alt="046edd45-2e4d-474b-9791-5b00cb2fc6aa" src="https://github.com/user-attachments/assets/27466f06-7059-47c0-835b-58a3589d37d6" />
+
 <img width="1106" height="658" alt="Screenshot 2026-12-10 011720" src="https://github.com/user-attachments/assets/3249d8ae-bee9-41d8-916f-3bf6538d7668" />
 
 ---
